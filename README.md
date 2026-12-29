@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Atharva Tribhuwane, full-stack engineer. I build web apps with Angular, NestJS and MongoDB, mostly for IoT products.">
+  <img src="./assets/hero.svg" width="100%" alt="Atharva Tribhuwane, full-stack engineer. I build web apps with Angular, NestJS and MongoDB.">
 </p>
 
 <p align="center">
