@@ -1,24 +1,33 @@
-[![MasterHead](https://binaryinformatics.com/wp-content/uploads/2019/01/MERN-Stack-Development-and-Consulting-Services.jpg)](https://atharva-tribhuwane.io)
-<h1 align="center">Hi 👋, I'm Atharva Tribhuwane</h1>
-<img align="right" width="40%" src="https://cdn.dribbble.com/users/1292677/screenshots/6139167/media/fcf7fd0c619bb87706533079240915f3.gif" alt="img">
-<h3 align="center">A full stack developer</h3>
+Atharva Tribhuwane. Full-stack engineer, mostly backend. I build sync, queues and multi-tenant systems that keep going when the network drops.
 
-- 🌱 I’m currently learning **MERN STACK**
+Medium npm Email
 
-- 👨‍💻 All of my projects are available at [https://atharvatribhuwane.netlify.app/](https://atharvatribhuwane.netlify.app/)
+Four years in production, currently building IoT platforms at Halma plc in Ahmedabad, India.
 
-- 💬 Ask me about **React, Redux, JavaScript, HTML, CSS, Nose.js, express, Mongodb,**
+Open source
 
-- 📫 How to reach me **tribhuwane.a@gmail.com**
+nest-tenentify: auth and tenant isolation for NestJS. One guard decides who gets in, and which tenant's data they can touch.
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1G6EVqTRPPrF6C0zsJRQADhyeEkI1_ZVW/view?usp=sharing](https://drive.google.com/file/d/1G6EVqTRPPrF6C0zsJRQADhyeEkI1_ZVW/view?usp=sharing)
+npm version CI
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/atharva-tribhuwane/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/atharva-tribhuwane/" height="30" width="40" /></a>
-</p>
+I audited my own 1.0, fixed all five critical findings in 2.0, and published the report, including what is still open.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> </p>
+ngx-offload-client: moves fetching, parsing and caching into a Web Worker so Angular's main thread stays free. Results arrive as Signals.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=atharva-tribhuwane&show_icons=true&locale=en" alt="atharva-tribhuwane" /></p>
+npm version CI
+
+If the worker crashes, reads are replayed on the main thread. A POST that may already have been sent is not. How it works
+
+PILLAR: concept site for an invite-only network, built with React 19, GSAP and a hand-written canvas wave field.
+
+At work
+
+SyncIT Cloud: gas-detection platform replacing four legacy products. I designed the data model, two-way mobile sync, BullMQ pipeline and move to multi-tenancy. SensitConnect: environmental monitoring for IoT devices. I restructured telemetry storage, made reports stream from cursors, and moved chart work into Web Workers.
+
+Stack
+
+TypeScript, Node.js, NestJS, Express, MongoDB, Redis, Angular, RxJS, React, JavaScript, Docker, Nginx, GitHub Actions, Tailwind
+
+Writing
+
+Your API Is Doing Too Much. Move The Work to a Queue Angular Signals vs. RxJS: Why Signals Don't Replace RxJS Operators
